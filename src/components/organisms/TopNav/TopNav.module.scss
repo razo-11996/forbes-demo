@@ -1,0 +1,221 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: #171717;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  --gutter: 16px;
+}
+
+.topBar {
+  background: #171717;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.topRow {
+  height: 56px;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 14px;
+  position: relative;
+}
+
+.topLeft {
+  display: flex;
+  align-items: center;
+  justify-self: start;
+}
+
+.iconButton {
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.iconButton:hover {
+  border-color: rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.menuIcon {
+  display: block;
+}
+
+.forbesLogo {
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-self: center;
+}
+
+.forbesLogoSvg {
+  display: block;
+  width: 104px;
+  height: 28px;
+}
+
+.topRight {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  justify-self: end;
+}
+
+.subscribe {
+  background: #dc0000;
+  color: white;
+  border-radius: 8px;
+  height: 40px;
+  text-align: center;
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  max-width: 233px;
+  padding: 9px 16px;
+}
+
+.subscribe:hover {
+  filter: brightness(1.05);
+}
+
+.account {
+  gap: 6px !important;
+  width: 56px !important;
+  height: 32px !important;
+  padding: 4px !important;
+  border: none !important;
+  color: white !important;
+  display: flex !important;
+  cursor: pointer !important;
+  background: #333 !important;
+  align-items: center !important;
+  border-radius: 999px !important;
+  box-sizing: border-box !important;
+  justify-content: space-between !important;
+}
+
+.accountCircle {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #171717;
+  border: 1px solid #333;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.accountIcon {
+  flex-shrink: 0;
+  height: 14px;
+  width: 14px;
+  fill: #fff;
+}
+
+.badge {
+  align-items: center;
+  background: #dc0000;
+  border-radius: 50px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: 16px;
+  height: 16px;
+  font-size: 0.75rem;
+  justify-content: center;
+  left: 14px;
+  position: absolute;
+  top: -4px;
+  width: 16px;
+}
+
+.accountCaret {
+  opacity: 0.85;
+  width: 16px;
+  height: 16px;
+  display: block;
+}
+
+.account:hover .accountCircle {
+  background: rgba(0, 0, 0, 0.38);
+}
+
+.account:hover .accountCaret {
+  opacity: 0.95;
+}
+
+.account:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.22);
+}
+
+.u30Bar {
+  background: #171717;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.u30Row {
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.u30Logo {
+  display: inline-flex;
+  align-items: center;
+  min-width: 0;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.u30LogoSvg {
+  display: block;
+  width: 312px;
+  height: 22px;
+}
+
+.u30Nav {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin-left: auto;
+}
+
+.u30Link {
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 14px;
+  padding: 8px 0;
+}
+
+.u30Link:hover {
+  color: white;
+}
+
+@media (max-width: 860px) {
+  .subscribe {
+    display: none;
+  }
+  .u30Nav {
+    gap: 16px;
+  }
+  .u30Link {
+    font-size: 13px;
+  }
+  .u30LogoSvg {
+    width: 250px;
+  }
+}

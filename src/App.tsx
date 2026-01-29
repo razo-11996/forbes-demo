@@ -1,26 +1,15 @@
-import React from 'react';
-import logo from './logo.svg';
-import './App.css';
+import { NotFoundPage } from './pages/NotFoundPage/NotFoundPage';
+import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { Under30CategoryPage } from './pages/Under30CategoryPage/Under30CategoryPage';
 
-function App() {
+export default function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Navigate to="/30-under-30/2025/ai" replace />} />
+        <Route path="/30-under-30/2025/ai" element={<Under30CategoryPage />} />
+        <Route path="*" element={<NotFoundPage />} />
+      </Routes>
+    </BrowserRouter>
   );
 }
-
-export default App;

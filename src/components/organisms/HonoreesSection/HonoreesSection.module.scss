@@ -1,0 +1,106 @@
+.section {
+  padding: 0 0 30px;
+}
+
+.block {
+  padding: 22px 0 0;
+}
+
+.block:first-child {
+  padding-top: 0;
+}
+
+.pagerBar {
+  background: transparent;
+  color: rgba(255, 255, 255, 0.92);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.pagerRow {
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 650;
+}
+
+.leftText {
+  letter-spacing: 0.02em;
+}
+
+.rainbowDot {
+  width: 26px;
+  height: 26px;
+  border-radius: 999px;
+  background: conic-gradient(#ff004c, #ff7a00, #ffea00, #00d084, #00b7ff, #7a5cff, #ff004c);
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.06) inset;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.pageLabel {
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.68;
+}
+
+.pageButtons :global(button) {
+  padding: 8px 10px;
+  border-radius: 999px;
+}
+
+.featuredRow {
+  padding: 0 0 16px;
+  display: grid;
+  margin: 70px 0;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.grid {
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  justify-items: center;
+  gap: 34px 36px;
+}
+
+.blockAd {
+  width: 100%;
+  padding: 18px 0 0;
+}
+
+@media (max-width: 1080px) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 860px) {
+  .featuredRow {
+    grid-template-columns: 1fr;
+  }
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 38px 24px;
+  }
+}
+
+@media (max-width: 620px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

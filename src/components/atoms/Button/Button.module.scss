@@ -1,0 +1,66 @@
+.button {
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  padding: 10px 14px;
+  background: transparent;
+  color: var(--color-text);
+  cursor: pointer;
+  transition:
+    background 160ms ease,
+    border-color 160ms ease,
+    transform 160ms ease;
+  user-select: none;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.button:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.primary {
+  background: var(--color-accent);
+  border-color: rgba(227, 18, 11, 0.55);
+}
+
+.primary:hover:not(:disabled) {
+  background: #ff1f17;
+}
+
+.ghost {
+  background: rgba(0, 0, 0, 0.04);
+  color: rgba(0, 0, 0, 0.86);
+  border-color: rgba(0, 0, 0, 0.14);
+}
+
+.ghost:hover:not(:disabled) {
+  background: rgba(0, 0, 0, 0.07);
+  border-color: rgba(0, 0, 0, 0.14);
+}
+
+.ghostDark {
+  background: transparent;
+  color: rgba(255, 255, 255, 0.9);
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+.ghostDark:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.22);
+}
+
+.unstyled {
+  all: unset;
+  box-sizing: border-box;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+.unstyled:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

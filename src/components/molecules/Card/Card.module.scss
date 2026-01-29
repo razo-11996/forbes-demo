@@ -1,0 +1,14 @@
+.card {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-2);
+  overflow: hidden;
+}
+
+.soft {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.solid {
+  background: var(--color-surface);
+  box-shadow: var(--shadow-1);
+}

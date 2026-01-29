@@ -1,0 +1,78 @@
+.footer {
+  padding: 54px 0 34px;
+  background: #171717;
+}
+
+.top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  color: #fff;
+}
+
+.brandSvg {
+  display: block;
+  width: 104px;
+  height: 28px;
+}
+
+.copy {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.rule {
+  margin: 26px 0;
+}
+
+.nav {
+  display: grid;
+  gap: 26px;
+  justify-items: center;
+}
+
+.links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px 28px;
+  align-items: center;
+  justify-content: center;
+  max-width: 1200px;
+}
+
+.linksSecondary {
+  composes: links;
+  gap: 18px 36px;
+}
+
+.link {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.link:hover {
+  color: rgba(255, 255, 255, 0.92);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 720px) {
+  .brandSvg {
+    width: 92px;
+    height: 24px;
+  }
+  .copy {
+    font-size: 14px;
+  }
+}
